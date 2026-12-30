@@ -88,6 +88,12 @@ A shop already tracks invoices but needs customer follow-ups and stock control. 
 
 [Compare your selection across five bundles](https://malygin-dynamics-store.pale-amber-7944.chatgpt.site/bundle-calculator?utm_source=github&utm_medium=guide&utm_campaign=bundle_fit&utm_content=shop). Prices checked December 30, 2026. Check the listed versions before buying.
 
+## Why does one extra centimetre matter at dispatch?
+
+A 4 kg parcel in a 40 × 30 × 20 cm carton has a dimensional weight of 4.8 kg with a divisor of 5,000 cm³/kg. Increase the height to 21 cm and the result is 5.04 kg. With the higher of gross and dimensional weight rounded up in half-kilo steps, the chargeable weight jumps from **5 to 5.5 kg**.
+
+[Try the two-carton example](https://malygin-dynamics-store.pale-amber-7944.chatgpt.site/parcel-weight-scenarios?utm_source=github&utm_medium=guide&utm_campaign=carton_step). Uncheck the fit assumption to see why a smaller carton needs a physical check before it can be ranked. Use your own carrier's measurement rules for a real shipment.
+
 ## Explore more workflows
 
 [Find software by task and budget](https://malygin-dynamics-store.pale-amber-7944.chatgpt.site/find-software?utm_source=github&utm_medium=readme&utm_campaign=worked_examples) · [Interactive exercises on Hugging Face](https://huggingface.co/spaces/MalyginDynamics/product-demos) · [Video demonstrations](https://www.youtube.com/@malygindynamics) · [About Malygin Dynamics](https://malygin-dynamics-store.pale-amber-7944.chatgpt.site/company?utm_source=github&utm_medium=readme&utm_campaign=worked_examples)
