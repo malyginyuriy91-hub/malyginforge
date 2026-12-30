@@ -10,6 +10,8 @@ What changes a decision even when the total looks right? Try four short checks w
 
 ## Inside Malygin Dynamics
 
+[Why did two teams price the same shipment delay at $164.38 and $85.48?](guides/staged-shipment-funding.md) Reconcile the loan dates with a five-day example and runnable Python code.
+
 [Six construction RFI decisions](guides/construction-rfi.md) · Two late replies affect one activity. Does a three-day wait plus a one-day wait mean four days lost? Check the schedule example, then try the five related cases.
 
 [Browse all 39 software listings by task](PRODUCTS.md) · [Global 2.0 budget limits](guides/global-budget-floor.md) · [Tender Studio freight comparison](guides/tender-studio-freight.md)
