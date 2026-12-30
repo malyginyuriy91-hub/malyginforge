@@ -80,6 +80,12 @@ python examples/repair_balance.py
 python examples/shipment_premium.py
 ```
 
+## Which tools do you actually need?
+
+A shop already tracks invoices but needs customer follow-ups and stock control. Local CRM Studio ($39) and Inventory & Stock Manager ($19) cost $58 together. The Small Business Management Suite costs $59 and also includes CSV Data Quality Studio and Freelancer Invoice & Payment Tracker. If the shop needs the CSV check too, the three individual tools cost $83. The suite saves $24 in that case. Each tool stores its own data.
+
+[Compare your selection across five bundles](https://malygin-dynamics-store.pale-amber-7944.chatgpt.site/bundle-calculator?utm_source=github&utm_medium=guide&utm_campaign=bundle_fit&utm_content=shop). Prices checked December 30, 2026. Check the listed versions before buying.
+
 ## Explore more workflows
 
 [Find software by task and budget](https://malygin-dynamics-store.pale-amber-7944.chatgpt.site/find-software?utm_source=github&utm_medium=readme&utm_campaign=worked_examples) · [Interactive exercises on Hugging Face](https://huggingface.co/spaces/MalyginDynamics/product-demos) · [Video demonstrations](https://www.youtube.com/@malygindynamics) · [About Malygin Dynamics](https://malygin-dynamics-store.pale-amber-7944.chatgpt.site/company?utm_source=github&utm_medium=readme&utm_campaign=worked_examples)
