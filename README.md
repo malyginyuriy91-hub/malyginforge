@@ -1,6 +1,6 @@
 # Malygin Dynamics | Worked software examples
 
-What changes a decision even when the total looks right? Try three short checks with fictional records. Each one includes a result you can verify independently.
+What changes a decision even when the total looks right? Try four short checks with fictional records. Each one includes a result you can verify independently.
 
 Malygin Dynamics builds software for project engineers, small businesses and data analysts. **Malygin Forge** is our private AI system under development. This public repository contains standalone examples only. It provides no access to Forge, customer records or commercial software source code.
 
@@ -47,13 +47,31 @@ Both totals are $240. A17 is $60 short, while A71 has a payment without a matchi
 
 [Watch the check and get the free tool](https://malygin-dynamics-store.pale-amber-7944.chatgpt.site/free-tools?utm_source=github&utm_medium=readme&utm_campaign=worked_examples#sheet-check)
 
+## 4. Is faster shipping worth an extra $300?
+
+A supplier offers to shorten delivery by nine days for $300. Your team finances a $100,000 shipment at 12% simple annual interest. Suppose every day saved also shortens the financing period by one day. Does the offer cover its cost?
+
+| Days saved | Interest saved | After the $300 premium |
+|---:|---:|---:|
+| 5 | $164.38 | −$135.62 |
+| 9 | $295.89 | −$4.11 |
+| 10 | $328.77 | +$28.77 |
+| 14 | $460.27 | +$160.27 |
+
+**Ten whole days** cover the premium on interest alone. Divide $300 by the daily interest of $100,000 × 0.12 ÷ 365 and round the result up. The example rounds money only for display.
+
+Ask when financing actually ends. If the loan runs to a fixed maturity regardless of delivery, the interest saving could be zero. Separately check storage fees, stockouts and late-delivery penalties.
+
+[Try the Global 2.0 shipment calculator](https://malygin-dynamics-store.pale-amber-7944.chatgpt.site/global-2-market-analysis?utm_source=github&utm_medium=readme&utm_campaign=freight_premium) and enter 9 or 10 extra days. The calculator shows interest only. [Run the companion example](examples/shipment_premium.py) to subtract the premium and find the first break-even day.
+
 ## Run locally
 
-With Python 3.9 or newer, run these commands from the repository root. Both examples use the standard library and need no API credentials.
+With Python 3.9 or newer, run these commands from the repository root. All three scripts use the standard library and need no API credentials.
 
 ```sh
 python examples/market_weights.py
 python examples/repair_balance.py
+python examples/shipment_premium.py
 ```
 
 ## Explore more workflows
