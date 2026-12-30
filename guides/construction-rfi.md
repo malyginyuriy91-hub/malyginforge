@@ -2,6 +2,10 @@
 
 A request for information (RFI) can change a drawing, a start date or an estimate. The six fictional cases below show what evidence the project team would need before acting. Try the questions first, then open the explanations. All examples are independent.
 
+[Download the interactive exercise](https://github.com/malyginyuriy91-hub/malyginforge/raw/refs/heads/main/examples/construction-rfi.html) · [View the exercise source](../examples/construction-rfi.html)
+
+Save the HTML file and open it in a browser. Pick any case and compare both answers. The exercise runs offline. Only external links require an internet connection.
+
 [See the illustrated examples on YouTube](https://www.youtube.com/post/UgkxG6G4dWX5bUijHV8QUwYV4O6FJbgvnDhI) · [Browse all eight RFI tools](https://malyginyuriy.gumroad.com/?section=H5nYd01vzPKH9K2Wwj_ZPA==#H5nYd01vzPKH9K2Wwj_ZPA==)
 
 ## 1. Does a similar request settle this question?
