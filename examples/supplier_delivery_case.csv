@@ -1,0 +1,4 @@
+supplier,base_usd,freight_usd,scope_allowance_usd,extra_days,scope_status
+A,97600,1450,950,14,confirmed
+B,100300,0,0,4,confirmed
+C,97400,500,,7,unconfirmed
