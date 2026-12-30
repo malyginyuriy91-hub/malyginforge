@@ -29,9 +29,11 @@ Malygin Dynamics develops tools for project teams, analysts, workshops and small
 
 ## Workshops and inventory
 
-- [Shelf Life at Receipt 1.0.0](https://malyginyuriy.gumroad.com/l/gqfhqh?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=gqfhqh) — $15
-- [Assembly Kit Capacity 1.0.1](https://malyginyuriy.gumroad.com/l/aarsqz?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=aarsqz) — $25
-- [Bar Cut & Remnant 1.0.0](https://malyginyuriy.gumroad.com/l/fhmwlg?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=fhmwlg) — $15
+[Three checks before promising a delivery](guides/production-stock-checks.md)
+
+- [Shelf Life at Receipt 1.0.0](https://malyginyuriy.gumroad.com/l/gqfhqh?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=gqfhqh) — $15 · [Try the calculator](https://malygin-dynamics-store.pale-amber-7944.chatgpt.site/shelf-life-at-receipt?utm_source=github&utm_medium=catalog&utm_campaign=production_checks&utm_content=gqfhqh)
+- [Assembly Kit Capacity 1.0.1](https://malyginyuriy.gumroad.com/l/aarsqz?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=aarsqz) — $25 · [Try the calculator](https://malygin-dynamics-store.pale-amber-7944.chatgpt.site/assembly-kit-capacity?utm_source=github&utm_medium=catalog&utm_campaign=production_checks&utm_content=aarsqz)
+- [Bar Cut & Remnant 1.0.0](https://malyginyuriy.gumroad.com/l/fhmwlg?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=fhmwlg) — $15 · [Try the calculator](https://malygin-dynamics-store.pale-amber-7944.chatgpt.site/bar-cut-kerf?utm_source=github&utm_medium=catalog&utm_campaign=production_checks&utm_content=fhmwlg)
 - [Workshop Studio 0.8.0 | Repair Orders & Payments](https://malyginyuriy.gumroad.com/l/gqdjyb?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=gqdjyb) — $49 · [Check whether a second receipt changes the balance](https://malygin-dynamics-store.pale-amber-7944.chatgpt.site/repair-order-balance?utm_source=github&utm_medium=catalog&utm_campaign=worked_checks)
 - [Inventory & Stock Manager](https://malyginyuriy.gumroad.com/l/bpatks?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=bpatks) — $19
 
