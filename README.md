@@ -6,7 +6,9 @@ Malygin Dynamics builds software for project engineers, small businesses and dat
 
 ## Inside Malygin Dynamics
 
-[Browse all 33 software listings by task](PRODUCTS.md) · [Global 2.0 budget limits](guides/global-budget-floor.md) · [Tender Studio freight comparison](guides/tender-studio-freight.md)
+[Six construction RFI decisions](guides/construction-rfi.md) · Two late replies affect one activity. Does a three-day wait plus a one-day wait mean four days lost? Check the schedule example, then try the five related cases.
+
+[Browse all 39 software listings by task](PRODUCTS.md) · [Global 2.0 budget limits](guides/global-budget-floor.md) · [Tender Studio freight comparison](guides/tender-studio-freight.md)
 
 [When is a $300 higher supplier quote cheaper?](guides/supplier-quote-vs-delivery-cost.md) Compare three fictional offers, handle a missing scope allowance and see why a one-day slip changes the winner. Includes [sample quotes in CSV](examples/supplier_delivery_case.csv) and a free calculator.
 
