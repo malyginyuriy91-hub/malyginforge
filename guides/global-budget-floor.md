@@ -4,6 +4,8 @@ Inside Malygin Dynamics • Decision Lab • Fictional exercise
 
 A team must deliver Water ($120,000) and Power ($140,000). Its original budget is $500,000. **The largest feasible cut is 48%.** A 50% cut leaves a $10,000 shortfall even if every optional activity is cancelled.
 
+[Watch Global 2.0 test both budget cuts · 30 seconds](https://youtube.com/shorts/Pp9tetpFYXs)
+
 ## Reproduce the test in Global 2.0
 
 Open Decision Lab → Budget survival in Global 2.0 RC5.22 Rev.7.1. Set the original budget to 500000. Replace the project list with this CSV. The last column marks mandatory work.
