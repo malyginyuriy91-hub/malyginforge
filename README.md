@@ -4,6 +4,10 @@ What changes a decision even when the total looks right? Try four short checks w
 
 Malygin Dynamics builds software for project engineers, small businesses and data analysts. **Malygin Forge** is our private AI system under development. This public repository contains standalone examples only. It provides no access to Forge, customer records or commercial software source code.
 
+## Inside Malygin Dynamics
+
+[When is a $300 higher supplier quote cheaper?](guides/supplier-quote-vs-delivery-cost.md) Compare three fictional offers, handle a missing scope allowance and see why a one-day slip changes the winner. Includes [sample quotes in CSV](examples/supplier_delivery_case.csv) and a free calculator.
+
 ## 1. When does a market ranking reverse?
 
 A team is choosing between two fictional markets. Market A scores 80 for growth and 35 for internet use. Market B scores 55 and 75. The two weights must add up to 100%.
