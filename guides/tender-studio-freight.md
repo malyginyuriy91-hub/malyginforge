@@ -10,6 +10,8 @@ A buyer receives three offers for the same parts. Offer A starts $600 below B. F
 | B | 10,400 | 0 | 10,400 | Complete |
 | C | 9,000 | 200 | 9,200 | Not confirmed |
 
+[Watch the supplier comparison in Tender Studio · 30 seconds](https://youtube.com/shorts/lhZOcC36O60)
+
 ## Reproduce it in Supplier comparison
 
 Use one package called Parts, USD, seven days of lead time and the same tax basis for all offers. Leave discounts and scope allowances at zero. Set C to Not confirmed. The register shows three records, but the complete-offer ranking contains only B and A in that order.
