@@ -1,6 +1,6 @@
 # Malygin Dynamics software guide
 
-Malygin Dynamics develops tools for project teams, analysts, workshops and small businesses. This guide covers 32 published listings as of 30 December 2026. Prices are in USD. Check the product page for the delivered build, requirements and licence. A release candidate is marked RC. Collections include only the items named on their own listings.
+Malygin Dynamics develops tools for project teams, analysts, workshops and small businesses. This guide covers 33 published listings as of 30 December 2026. Prices are in USD. Check the product page for the delivered build, requirements and licence. A release candidate is marked RC. Collections include only the items named on their own listings.
 
 ## Which tool fits the decision?
 
@@ -11,7 +11,7 @@ Malygin Dynamics develops tools for project teams, analysts, workshops and small
 
 ## Markets and decision support
 
-- [Malygin Dynamics Global 2.0 RC5.22 Rev.7.1](https://malyginyuriy.gumroad.com/l/clils?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=clils) — $199
+- [Malygin Dynamics Global 2.0 RC5.22 Rev.7.1](https://malyginyuriy.gumroad.com/l/clils?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=clils) — $199 · [Test the maximum budget cut](https://malygin-dynamics-store.pale-amber-7944.chatgpt.site/global-budget-survival?utm_source=github&utm_medium=catalog&utm_campaign=worked_checks#try-budget)
 - [Impact Intelligence Global](https://malyginyuriy.gumroad.com/l/hffrwa?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=hffrwa) — $99
 
 ## Procurement, engineering and construction
@@ -19,7 +19,7 @@ Malygin Dynamics develops tools for project teams, analysts, workshops and small
 - [Tender Studio v2.0 RC1 | Supplier Comparison & Bid Readiness](https://malyginyuriy.gumroad.com/l/atvvu?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=atvvu) — $39
 - [Engineering Quote Studio](https://malyginyuriy.gumroad.com/l/sjsfz?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=sjsfz) — $25
 - [Procurement & Long Lead Tracker Pro](https://malyginyuriy.gumroad.com/l/xdgnrp?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=xdgnrp) — $79
-- [BOQ & Quantity Reconciliation Studio](https://malyginyuriy.gumroad.com/l/oummc?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=oummc) — $99
+- [BOQ & Quantity Reconciliation Studio](https://malyginyuriy.gumroad.com/l/oummc?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=oummc) — $99 · [Split a $1,440 BOQ change into three effects](https://malygin-dynamics-store.pale-amber-7944.chatgpt.site/boq-quantity-rate-variance?utm_source=github&utm_medium=catalog&utm_campaign=worked_checks)
 - [CPM Schedule & Delay Analyzer](https://malyginyuriy.gumroad.com/l/tdctr?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=tdctr) — $129
 - [Project Cost Control & EVM Studio](https://malyginyuriy.gumroad.com/l/wmhbbz?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=wmhbbz) — $149
 - [Change Order & Variations Pro](https://malyginyuriy.gumroad.com/l/qmwemp?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=qmwemp) — $89
@@ -29,15 +29,16 @@ Malygin Dynamics develops tools for project teams, analysts, workshops and small
 
 ## Workshops and inventory
 
-- [Assembly Kit Capacity 1.0.0](https://malyginyuriy.gumroad.com/l/aarsqz?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=aarsqz) — $25
+- [Shelf Life at Receipt 1.0.0](https://malyginyuriy.gumroad.com/l/gqfhqh?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=gqfhqh) — $15
+- [Assembly Kit Capacity 1.0.1](https://malyginyuriy.gumroad.com/l/aarsqz?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=aarsqz) — $25
 - [Bar Cut & Remnant 1.0.0](https://malyginyuriy.gumroad.com/l/fhmwlg?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=fhmwlg) — $15
-- [Workshop Studio 0.8.0 | Repair Orders & Payments](https://malyginyuriy.gumroad.com/l/gqdjyb?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=gqdjyb) — $49
+- [Workshop Studio 0.8.0 | Repair Orders & Payments](https://malyginyuriy.gumroad.com/l/gqdjyb?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=gqdjyb) — $49 · [Check whether a second receipt changes the balance](https://malygin-dynamics-store.pale-amber-7944.chatgpt.site/repair-order-balance?utm_source=github&utm_medium=catalog&utm_campaign=worked_checks)
 - [Inventory & Stock Manager](https://malyginyuriy.gumroad.com/l/bpatks?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=bpatks) — $19
 
 ## Data checks and reconciliation
 
 - [Sheet Check v1.0](https://malyginyuriy.gumroad.com/l/culjrx?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=culjrx) — Free download, optional payment
-- [Invoice Intelligence 0.7.0 | Supplier Reconciliation](https://malyginyuriy.gumroad.com/l/rwdko?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=rwdko) — $149
+- [Invoice Intelligence 0.7.0 | Supplier Reconciliation](https://malyginyuriy.gumroad.com/l/rwdko?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=rwdko) — $149 · [Find a $300 allocation gap in matching balances](https://malygin-dynamics-store.pale-amber-7944.chatgpt.site/invoice-allocation-check?utm_source=github&utm_medium=catalog&utm_campaign=worked_checks)
 - [Data Migration Preflight 0.15 | CSV & Excel](https://malyginyuriy.gumroad.com/l/bqajn?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=bqajn) — $29
 - [CSV Data Quality Studio](https://malyginyuriy.gumroad.com/l/qbwmb?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=qbwmb) — $25
 - [File Integrity Audit Studio](https://malyginyuriy.gumroad.com/l/hzpmsw?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=hzpmsw) — $29
