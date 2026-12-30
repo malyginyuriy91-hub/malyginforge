@@ -2,7 +2,11 @@
 
 What changes a decision even when the total looks right? Try four short checks with fictional records. Each one includes a result you can verify independently.
 
-Malygin Dynamics builds software for project engineers, small businesses and data analysts. **Malygin Forge** is our private AI system under development. This public repository contains standalone examples only. It provides no access to Forge, customer records or commercial software source code.
+[Malygin Dynamics](https://malygin-dynamics-store.pale-amber-7944.chatgpt.site/company) develops commercial software and custom applications for engineering, operations and data analysis. Our portfolio includes Impact Intelligence Global for country and market analysis, RFI software for construction teams, Workshop Studio for repair businesses and Sheet Check for spreadsheet review.
+
+[Find software by task](https://malygin-dynamics-store.pale-amber-7944.chatgpt.site/find-software) · [Run six interactive examples](https://huggingface.co/spaces/MalyginDynamics/product-demos)
+
+**Malygin Forge** is our private AI system under development. This public repository contains standalone examples only. It provides no access to Forge, customer records or commercial software source code.
 
 ## Inside Malygin Dynamics
 
