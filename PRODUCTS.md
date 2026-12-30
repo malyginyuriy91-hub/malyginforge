@@ -1,8 +1,10 @@
 # Malygin Dynamics software guide
 
-Malygin Dynamics develops tools for project teams, analysts, workshops and small businesses. This guide covers 33 published listings as of 30 December 2026. Prices are in USD. Check the product page for the delivered build, requirements and licence. A release candidate is marked RC. Collections include only the items named on their own listings.
+Malygin Dynamics develops tools for project teams, analysts, workshops and small businesses. This guide covers 39 published listings as of 30 December 2026. Prices are in USD. Check the product page for the delivered build, requirements and licence. A release candidate is marked RC. Collections include only the items named on their own listings.
 
 ## Which tool fits the decision?
+
+- **Which RFI needs action?** [Try six worked examples](guides/construction-rfi.md) covering questions, drawing references, reviewer conflicts, activity delays, cost changes and bidder notices.
 
 - **Global 2.0 or Impact Intelligence Global?** Use Global 2.0 for scenario testing and market screening. Choose Impact Intelligence Global for country briefs across up to four economies. [Reproduce a funding shortfall](guides/global-budget-floor.md).
 - **Tender Studio or Engineering Quote Studio?** Compare incoming supplier bids in Tender Studio. Prepare outgoing scope-based quotations in Engineering Quote Studio. [Check how freight changes the winner](guides/tender-studio-freight.md).
@@ -25,6 +27,12 @@ Malygin Dynamics develops tools for project teams, analysts, workshops and small
 - [Change Order & Variations Pro](https://malyginyuriy.gumroad.com/l/qmwemp?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=qmwemp) — $89
 - [RFI Register Starter v1.0](https://malyginyuriy.gumroad.com/l/dfzra?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=dfzra) — Free download, optional payment
 - [RFI & Submittal Control](https://malyginyuriy.gumroad.com/l/ezikhw?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=ezikhw) — $39
+- [RFI Workfront Planner 1.0.0](https://malyginyuriy.gumroad.com/l/tfbafqw?utm_source=github&utm_medium=catalog&utm_campaign=construction_rfi&utm_content=tfbafqw) — $29
+- [RFI Question Builder 1.0.0](https://malyginyuriy.gumroad.com/l/gtvwzt?utm_source=github&utm_medium=catalog&utm_campaign=construction_rfi&utm_content=gtvwzt) — $25
+- [RFI Response Matrix 1.0.0](https://malyginyuriy.gumroad.com/l/apvuej?utm_source=github&utm_medium=catalog&utm_campaign=construction_rfi&utm_content=apvuej) — $29
+- [RFI Bid Bulletin 1.0.0](https://malyginyuriy.gumroad.com/l/rsxyku?utm_source=github&utm_medium=catalog&utm_campaign=construction_rfi&utm_content=rsxyku) — $29
+- [RFI Change Cost Bridge 1.0.0](https://malyginyuriy.gumroad.com/l/odjss?utm_source=github&utm_medium=catalog&utm_campaign=construction_rfi&utm_content=odjss) — $35
+- [RFI Drawing Pins 1.0.0](https://malyginyuriy.gumroad.com/l/pmdccf?utm_source=github&utm_medium=catalog&utm_campaign=construction_rfi&utm_content=pmdccf) — $39
 - [Project Document Manager](https://malyginyuriy.gumroad.com/l/yglnei?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=yglnei) — $29
 
 ## Workshops and inventory
