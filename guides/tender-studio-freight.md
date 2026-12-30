@@ -12,6 +12,8 @@ A buyer receives three offers for the same parts. Offer A starts $600 below B. F
 
 [Watch the supplier comparison in Tender Studio · 30 seconds](https://youtube.com/shorts/lhZOcC36O60)
 
+[Open the supplier calculator and select “Load the $850 freight example”](https://malygin-dynamics-store.pale-amber-7944.chatgpt.site/supplier-quote-comparison?utm_source=github&utm_medium=guide&utm_campaign=tender-studio-freight)
+
 ## Reproduce it in Supplier comparison
 
 Use one package called Parts, USD, seven days of lead time and the same tax basis for all offers. Leave discounts and scope allowances at zero. Set C to Not confirmed. The register shows three records, but the complete-offer ranking contains only B and A in that order.
