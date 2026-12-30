@@ -6,6 +6,8 @@ A team must deliver Water ($120,000) and Power ($140,000). Its original budget i
 
 [Watch Global 2.0 test both budget cuts · 30 seconds](https://youtube.com/shorts/Pp9tetpFYXs)
 
+[Try the budget calculator and select “Load the 50% cut from the video”](https://malygin-dynamics-store.pale-amber-7944.chatgpt.site/global-budget-survival?utm_source=github&utm_medium=guide&utm_campaign=global-budget-floor#try-budget)
+
 ## Reproduce the test in Global 2.0
 
 Open Decision Lab → Budget survival in Global 2.0 RC5.22 Rev.7.1. Set the original budget to 500000. Replace the project list with this CSV. The last column marks mandatory work.
