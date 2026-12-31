@@ -104,6 +104,39 @@ A 4 kg parcel in a 40 × 30 × 20 cm carton has a dimensional weight of 4.8 kg w
 
 [Try the two-carton example](https://malygin-dynamics-store.pale-amber-7944.chatgpt.site/parcel-weight-scenarios?utm_source=github&utm_medium=guide&utm_campaign=carton_step). Uncheck the fit assumption to see why a smaller carton needs a physical check before it can be ranked. Use your own carrier's measurement rules for a real shipment.
 
+## When does a correct stock total hide a location error?
+
+*31 December 2026 · E-commerce and inventory control · Fictional example*
+
+A merchant exports inventory before and after a catalogue update. SKU 0017 still has 20 units in total. Can the team conclude that nothing changed?
+
+| SKU | Location | Before | After | Change |
+|---|---|---:|---:|---:|
+| 0017 | East | 12 | 8 | −4 |
+| 0017 | West | 8 | 12 | +4 |
+| Total | | 20 | 20 | 0 |
+
+The overall count is unchanged, but the location-level differences need checking. They could reflect a legitimate transfer, a delayed posting or an export error; the comparison alone cannot decide.
+
+Preserve the original exports. Treat SKU as text (including leading zeros). Use SKU + Location as a combined key only if it uniquely identifies each row; otherwise resolve or aggregate duplicates according to your business rules first. Compare the same inventory status and snapshot cut-off. Check movement records before correcting stock.
+
+To reproduce, save these fictional tables as UTF-8 CSV (import SKU as text in Excel).
+
+Before:
+```csv
+SKU,Location,Quantity
+0017,East,12
+0017,West,8
+```
+After:
+```csv
+SKU,Location,Quantity
+0017,East,8
+0017,West,12
+```
+
+[Data Migration Preflight 0.15 · US$29, requirements and purchase](https://malyginyuriy.gumroad.com/l/bqajn?utm_source=github&utm_medium=referral&utm_campaign=md_growth_202701_bqajn&utm_content=stock_location_delta_20261231) supports CSV or single-sheet XLSX comparisons using up to four key columns. Choose SKU and Location as matching keys and compare Quantity. This is a suggested workflow based on the documented features, not a recorded test of the delivered app. Preflight does not connect to Shopify, restore inventory or decide whether a change was authorised. Requires Python 3.11 or 3.12, Tk and dependencies; current listing documents Linux testing with synthetic data. Review requirements before buying and do not import this exercise into a live shop.
+
 ## Explore more workflows
 
 [Find software by task and budget](https://malygin-dynamics-store.pale-amber-7944.chatgpt.site/find-software?utm_source=github&utm_medium=readme&utm_campaign=worked_examples) · [Interactive exercises on Hugging Face](https://huggingface.co/spaces/MalyginDynamics/product-demos) · [Video demonstrations](https://www.youtube.com/@malygindynamics) · [About Malygin Dynamics](https://malygin-dynamics-store.pale-amber-7944.chatgpt.site/company?utm_source=github&utm_medium=readme&utm_campaign=worked_examples)
