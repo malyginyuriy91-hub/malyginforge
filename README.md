@@ -12,6 +12,8 @@ What changes a decision even when the total looks right? Try four short checks w
 
 [Watch What Changed? · 1 min 31 sec](https://www.youtube.com/watch?v=S0qHtAcrTrk) — A revised drawing adds 27 square metres. Follow the change from quantity takeoff to a contract decision, then see how the same question applies to payments and country data.
 
+[Four branches, four rows. Why are only two branches current?](guides/dashboard-coverage.md) Run the SQLite example to spot a missing site even when the row count looks right.
+
 [Which client pays faster?](guides/payment-days.md) Compare two AED 4,800 invoices in Excel. Moving one receipt by a day flips the ranking without changing the year-end balance.
 
 [Why did two teams price the same shipment delay at $164.38 and $85.48?](guides/staged-shipment-funding.md) Reconcile the loan dates with a five-day example and runnable Python code.
