@@ -10,6 +10,8 @@ What changes a decision even when the total looks right? Try four short checks w
 
 ## Inside Malygin Dynamics
 
+[Watch What Changed? · 1 min 31 sec](https://www.youtube.com/watch?v=S0qHtAcrTrk) — A revised drawing adds 27 square metres. Follow the change from quantity takeoff to a contract decision, then see how the same question applies to payments and country data.
+
 [Why did two teams price the same shipment delay at $164.38 and $85.48?](guides/staged-shipment-funding.md) Reconcile the loan dates with a five-day example and runnable Python code.
 
 [Six construction RFI decisions](guides/construction-rfi.md) · Two late replies affect one activity. Does a three-day wait plus a one-day wait mean four days lost? Check the schedule example, then try the five related cases.
