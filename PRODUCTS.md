@@ -1,6 +1,6 @@
 # Malygin Dynamics software guide
 
-Malygin Dynamics develops tools for project teams, analysts, workshops and small businesses. This guide covers 39 published listings as of 30 December 2026. Prices are in USD. Check the product page for the delivered build, requirements and licence. A release candidate is marked RC. Collections include only the items named on their own listings.
+Malygin Dynamics develops tools for project teams, analysts, workshops and small businesses. This guide covers 43 published listings as of 2 January 2027. Prices are in USD. Check the product page for the delivered build, requirements and licence. A release candidate is marked RC. Collections include only the items named on their own listings.
 
 ## Which tool fits the decision?
 
@@ -44,6 +44,16 @@ Malygin Dynamics develops tools for project teams, analysts, workshops and small
 - [Bar Cut & Remnant 1.0.0](https://malyginyuriy.gumroad.com/l/fhmwlg?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=fhmwlg) — $15 · [Try the calculator](https://malygin-dynamics-store.pale-amber-7944.chatgpt.site/bar-cut-kerf?utm_source=github&utm_medium=catalog&utm_campaign=production_checks&utm_content=fhmwlg) · [Product overview](https://malygin-dynamics-store.pale-amber-7944.chatgpt.site/software-bar-cut-remnant?utm_source=github&utm_medium=referral&utm_campaign=md_growth_202701_fhmwlg&utm_content=catalog_preview_01)
 - [Workshop Studio 0.8.0 | Repair Orders & Payments](https://malyginyuriy.gumroad.com/l/gqdjyb?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=gqdjyb) — $49 · [Check whether a second receipt changes the balance](https://malygin-dynamics-store.pale-amber-7944.chatgpt.site/repair-order-balance?utm_source=github&utm_medium=catalog&utm_campaign=worked_checks) · [Product overview](https://malygin-dynamics-store.pale-amber-7944.chatgpt.site/software-workshop-studio?utm_source=github&utm_medium=referral&utm_campaign=md_growth_202701_gqdjyb&utm_content=catalog_preview_01)
 - [Inventory & Stock Manager](https://malyginyuriy.gumroad.com/l/bpatks?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=bpatks) — $19 · [Product overview](https://malygin-dynamics-store.pale-amber-7944.chatgpt.site/software-inventory-stock-manager?utm_source=github&utm_medium=referral&utm_campaign=md_growth_202701_bpatks&utm_content=catalog_preview_01)
+
+## Production and dispatch
+
+- **Check a measured part.** A 10 mm feature allows −0.02 to +0.05 mm. A reading of 10.050 mm sits on the upper limit. A blank means the feature still needs measuring. [Dimensional Limits 1.0.0](https://malyginyuriy.gumroad.com/l/ohybcl?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=ohybcl) — $15
+
+- **Plan cover for an absence.** A station needs two qualified people. Three names appear on the roster, but one qualification has expired and one person is away. Only one person can cover the station. [Skill Backup Map 1.0.0](https://malyginyuriy.gumroad.com/l/ksxxi?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=ksxxi) — $15
+
+- **Check the contents of a parcel.** The order calls for two A units and one B. A box containing A, B and B has the right count but the wrong mix. Compare the item codes with the manifest before closing the parcel. [Pack Verify Desk 1.0.0](https://malyginyuriy.gumroad.com/l/jwtxmn?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=jwtxmn) — $15
+
+- **Compare cartons for the same shipment.** Once the contents are confirmed, compare packed dimensions and gross weight under your carrier’s rules. A lighter box can still have a higher chargeable weight. [Parcel Weight Scenarios 1.0.0](https://malyginyuriy.gumroad.com/l/ubovdo?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=ubovdo) — $19
 
 ## Data checks and reconciliation
 
