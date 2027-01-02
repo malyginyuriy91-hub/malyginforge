@@ -8,9 +8,9 @@ A team must deliver Water ($120,000) and Power ($140,000). Its original budget i
 
 [Try the budget calculator and select “Load the 50% cut from the video”](https://malygin-dynamics-store.pale-amber-7944.chatgpt.site/global-budget-survival?utm_source=github&utm_medium=guide&utm_campaign=global-budget-floor#try-budget)
 
-## Reproduce the test in Global 2.0
+## Reproduce the decision with five rows
 
-Open Decision Lab → Budget survival in Global 2.0 RC5.22 Rev.7.1. Set the original budget to 500000. Replace the project list with this CSV. The last column marks mandatory work.
+The video shows Global 2.0 RC5.22 Rev.7.1, an archived desktop build that is no longer for sale. You can reproduce the arithmetic in a spreadsheet. Paste the CSV into columns A–D starting at A1. The last column marks mandatory work.
 
 ```csv
 project,cost,points,required
@@ -21,7 +21,7 @@ Survey,50000,35,0
 Logistics,100000,60,0
 ```
 
-Run Calculate twice and compare the results.
+Enter `=SUMIF(D2:D6,1,B2:B6)` to total the mandatory costs. For each cut, multiply $500,000 by the percentage left and compare it with the required total.
 
 | Cut | Available | Required | Shortfall | Outcome |
 |---:|---:|---:|---:|---|
@@ -34,4 +34,4 @@ The result follows from 1 − 260,000 ÷ 500,000 = 0.48. Changing the points can
 
 Set the last field on the Power line to 0. At a 50% cut, Water and Training now fit for $210,000. The remaining $40,000 cannot fund the smallest remaining project. The model treats projects as independent and indivisible. Document dependencies separately.
 
-[Review Malygin Dynamics Global 2.0 RC on Gumroad](https://malyginyuriy.gumroad.com/l/clils?utm_source=github&utm_medium=article&utm_campaign=required_budget) · [Explore the product guide](../PRODUCTS.md)
+[Explore the product guide](../PRODUCTS.md)
