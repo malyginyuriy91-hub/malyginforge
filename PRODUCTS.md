@@ -1,19 +1,18 @@
 # Malygin Dynamics software guide
 
-Malygin Dynamics develops tools for project teams, analysts, workshops and small businesses. This guide covers 43 published listings as of 2 January 2027. Prices are in USD. Check the product page for the delivered build, requirements and licence. A release candidate is marked RC. Collections include only the items named on their own listings.
+Malygin Dynamics develops tools for project teams, analysts, workshops and small businesses. This guide covers 42 published listings as of 2 January 2027. Prices are in USD. Check the product page for the delivered build, requirements and licence. A release candidate is marked RC. Collections include only the items named on their own listings.
 
 ## Which tool fits the decision?
 
 - **Which RFI needs action?** [Try six worked examples](guides/construction-rfi.md) covering questions, drawing references, reviewer conflicts, activity delays, cost changes and bidder notices.
 
-- **Global 2.0 or Impact Intelligence Global?** Use Global 2.0 for scenario testing and market screening. Choose Impact Intelligence Global for country briefs across up to four economies. [Reproduce a funding shortfall](guides/global-budget-floor.md).
+- **Comparing country trends?** Impact Intelligence Global covers up to four economies. The [budget shortfall example](guides/global-budget-floor.md) uses a separate, archived Global 2.0 build.
 - **Tender Studio or Engineering Quote Studio?** Compare incoming supplier bids in Tender Studio. Prepare outgoing scope-based quotations in Engineering Quote Studio. [Check how freight changes the winner](guides/tender-studio-freight.md).
 - **Sheet Check or Invoice Intelligence?** Start with Sheet Check for a two-column reference comparison. Use Invoice Intelligence to investigate supplier allocations when closing balances agree.
 - **Assembly Kit Capacity or Bar Cut & Remnant?** Check whether available components cover a build plan with the first tool. Compare linear stock cutting plans with the second.
 
 ## Markets and decision support
 
-- [Malygin Dynamics Global 2.0 RC5.22 Rev.7.1](https://malyginyuriy.gumroad.com/l/clils?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=clils) — $199 · [Test the maximum budget cut](https://malygin-dynamics-store.pale-amber-7944.chatgpt.site/global-budget-survival?utm_source=github&utm_medium=catalog&utm_campaign=worked_checks#try-budget) · [Product overview](https://malygin-dynamics-store.pale-amber-7944.chatgpt.site/software-global-2?utm_source=github&utm_medium=referral&utm_campaign=md_growth_202701_clils&utm_content=catalog_preview_01)
 - [Impact Intelligence Global](https://malyginyuriy.gumroad.com/l/hffrwa?utm_source=github&utm_medium=catalog&utm_campaign=product_guide&utm_content=hffrwa) — $99 · [Product overview](https://malygin-dynamics-store.pale-amber-7944.chatgpt.site/software-impact-intelligence-global?utm_source=github&utm_medium=referral&utm_campaign=md_growth_202701_hffrwa&utm_content=catalog_preview_01)
 
 ## Procurement, engineering and construction
